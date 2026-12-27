@@ -1,5 +1,6 @@
-# Belajar Spring Dasar
+# Spring Basics Learning
 
-by Programmer Zaman Now
+A Spring Boot sample application for learning Spring fundamentals. It builds
+with the Maven wrapper (`./mvnw`).
 
-# Trigger jenkins 1
+Learning material follows Programmer Zaman Now tutorials.
